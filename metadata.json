@@ -1,0 +1,8 @@
+{
+  "name": "Remix Critter Chuckle GITHUB",
+  "description": "A joyful, senior-friendly animal guessing game with large clear imagery, quirky sound effects, humorous animations, and celebratory haptic feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
